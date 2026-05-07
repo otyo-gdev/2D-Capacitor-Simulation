@@ -1,0 +1,26 @@
+to compile:
+
+mkdir build
+cd build
+cmake ..
+make
+
+to run program:
+
+./CapacitorSim
+
+Info:
+Updated version of my interactive 2-plate capacitor potential visualizer
+
+new version includes:
+
+-parallelization with OpenMP
+-interactive display and rendering with Qt
+-button to open additional display with 3D rendering of electric potential (as a heightmap for comparison to gravitational analog) using a simple raytracer and OpenGL
+
+Notes:
+
+-Laplace equation solved using Jacobi iteration
+-Electric potential and field data can be exported to CSV files
+-Equipotential lines calculated using simple nearest neighbor comparison
+
